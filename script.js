@@ -1,7 +1,7 @@
 "use strict";
 
 /* ---------- Configuration ---------- */
-const API_BASE_URL = "http://127.0.0.1:8000";   // change if your FastAPI runs elsewhere
+const API_BASE_URL = "https://mental-helath-prediction-model.onrender.com";   // change if your FastAPI runs elsewhere
 const REQUEST_TIMEOUT_MS = 20000;
 
 const PLATFORMS = ["Facebook","LinkedIn","Instagram","Snapchat","Twitter","YouTube","TikTok",
